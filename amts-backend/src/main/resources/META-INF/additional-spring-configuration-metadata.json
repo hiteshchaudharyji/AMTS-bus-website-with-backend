@@ -1,0 +1,37 @@
+{
+  "properties": [
+    {
+      "name": "app.security.token-secret",
+      "type": "java.lang.String",
+      "description": "HS256 signing secret (at least 32 UTF-8 bytes). Set via AMTS_TOKEN_SECRET environment variable. If unset, an ephemeral random key is generated at startup."
+    },
+    {
+      "name": "app.security.token-ttl-seconds",
+      "type": "java.lang.Long",
+      "defaultValue": 86400,
+      "description": "JWT access token lifetime in seconds. Set via AMTS_TOKEN_TTL_SECONDS environment variable."
+    },
+    {
+      "name": "app.security.admin-email",
+      "type": "java.lang.String",
+      "description": "Email address for the optional bootstrap ADMIN account. Set via AMTS_ADMIN_EMAIL environment variable."
+    },
+    {
+      "name": "app.security.admin-password",
+      "type": "java.lang.String",
+      "description": "Password (at least 8 characters) for the optional bootstrap ADMIN account. Set via AMTS_ADMIN_PASSWORD environment variable."
+    },
+    {
+      "name": "app.security.admin-name",
+      "type": "java.lang.String",
+      "defaultValue": "AMTS Administrator",
+      "description": "Display name for the optional bootstrap ADMIN account. Set via AMTS_ADMIN_NAME environment variable."
+    },
+    {
+      "name": "app.cors.allowed-origins",
+      "type": "java.lang.String",
+      "defaultValue": "http://localhost:3000,http://localhost:5173,http://localhost:5174",
+      "description": "Comma-separated list of allowed CORS origins. Set via AMTS_CORS_ALLOWED_ORIGINS environment variable."
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+{
+  "scripts": {
+    "dev": "cd my-project && npm run dev",
+    "build": "cd my-project && npm run build"
+  }
+}
