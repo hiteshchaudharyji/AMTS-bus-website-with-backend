@@ -1,9 +1,0 @@
-{
-  "framework": "vite",
-  "installCommand": "if [ -d my-project ]; then npm --prefix my-project install --include=dev; else echo CWD=$(pwd); ls -la; npm install --include=dev; fi",
-  "buildCommand": "if [ -d my-project ]; then npm --prefix my-project run build; else npm run build; fi",
-  "outputDirectory": "my-project/dist",
-  "rewrites": [
-    { "source": "/(.*)", "destination": "/index.html" }
-  ]
-}
